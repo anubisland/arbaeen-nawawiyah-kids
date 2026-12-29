@@ -35,6 +35,7 @@
           <a href="pdf/arbaeen-nawawiyah-part1-2-complete.pdf" target="_blank" rel="noopener" class="btn btn-gold">📘 الكتاب الجامع (الجزءان 1+2 • 20 حديثاً PDF)</a>
           <a href="pdf/arbaeen-nawawiyah-part1-complete.pdf" target="_blank" rel="noopener" class="btn btn-light">📚 كتاب الجزء الأول (1–10 PDF)</a>
           <a href="pdf/arbaeen-nawawiyah-part2-complete.pdf" target="_blank" rel="noopener" class="btn btn-light">📗 كتاب الجزء الثاني (11–20 PDF)</a>
+          <a href="pdf/arbaeen-nawawiyah-part3-complete.pdf" target="_blank" rel="noopener" class="btn btn-light">📕 كتاب الجزء الثالث (21–30 PDF)</a>
         </div>
       </header>
 
@@ -53,11 +54,11 @@
         <div class="progress-top">
           <div>
             <h2 style="margin-bottom: 4px;">🏆 لوحة إنجاز البطل (تُحفظ تلقائياً على جهازك)</h2>
-            <p id="progressSubtitle" style="color: var(--muted); font-size: 0.92rem;">أكمل تحدّي البطل في كل حديث (8 أسئلة تفاعلية) لتجمع حتى 160 نجمة وتختم الجزأين الأول والثاني!</p>
+            <p id="progressSubtitle" style="color: var(--muted); font-size: 0.92rem;">أكمل تحدّي البطل في كل حديث (8 أسئلة تفاعلية) لتجمع حتى 240 نجمة وتختم الجزأين الأول والثاني!</p>
           </div>
           <div class="progress-stats">
-            <span class="stat-pill gold" id="totalStarsPill">⭐ 0 / 160 نجمة</span>
-            <span class="stat-pill emerald" id="completedLessonsPill">✅ 0 / 20 درساً</span>
+            <span class="stat-pill gold" id="totalStarsPill">⭐ 0 / 240 نجمة</span>
+            <span class="stat-pill emerald" id="completedLessonsPill">✅ 0 / 30 درساً</span>
             <button id="openCertModalBtn" class="btn btn-gold" style="padding: 7px 15px; font-size: 0.88rem; border-radius: 999px;">🎓 شهادة البطل</button>
           </div>
         </div>
@@ -67,14 +68,15 @@
       <section class="curriculum-section">
         <div class="curriculum-header">
           <div>
-            <h2 style="color: var(--emerald-dark); font-size: 1.4rem;">📜 فهرس الأربعين النووية (20 حديثاً نبوياً جامعاً)</h2>
+            <h2 style="color: var(--emerald-dark); font-size: 1.4rem;">📜 فهرس الأربعين النووية (30 حديثاً نبوياً جامعاً)</h2>
             <p style="color: var(--muted); font-size: 0.94rem;">حوارات قصصية مسموعة بالتشكيل + حفظ الحديث + الشرح المبسط + 160 سؤالاً تفاعلياً!</p>
           </div>
           <div class="filter-bar">
-            <button class="filter-btn active" data-filter="all">الكل (20)</button>
+            <button class="filter-btn active" data-filter="all">الكل (30)</button>
             <button class="filter-btn" data-filter="foundations">💎 ج1: أصول الدين (5)</button>
             <button class="filter-btn" data-filter="character">🌿 ج1: الأخلاق والاستقامة (5)</button>
             <button class="filter-btn" data-filter="part2">✨ الجزء الثاني: درر نبوية (10)</button>
+            <button class="filter-btn" data-filter="part3">🌟 الجزء الثالث: الإيمان والاتباع (10)</button>
           </div>
         </div>
         <div class="lessons-grid" id="lessonsGrid"></div>
@@ -151,7 +153,7 @@
   <div id="certModal" class="cert-modal" style="display: none;">
     <div class="cert-modal-card">
       <div class="cert-modal-controls"><input id="studentNameInput" type="text" placeholder="اكتب اسم البطل أو البطلة هنا..." /><button id="printCertBtn" class="btn btn-emerald">🖨️ طباعة / حفظ الشهادة PDF</button><button id="closeCertBtn" class="btn btn-outline">✕ إغلاق</button></div>
-      <div class="cert-sheet" id="certSheet"><div class="cert-inner-frame"><div class="cert-badge">🎓 شهادة إتمام الأربعين النووية للناشئة</div><h2>شهادة بطل السنة النبوية</h2><p class="cert-lead">تشهد منصة «الأربعين النووية للناشئة» بأن البطل / البطلة:</p><div class="cert-name" id="certStudentName">اسم البطل</div><p class="cert-body">قد أتمّ بنجاح دراسة <strong>الجزأين الأول والثاني من الأربعين النووية للناشئة (20 حديثاً)</strong> وحصل على <strong id="certStarsText">0 / 160 نجمة</strong>.</p><div class="cert-footer-row"><span>📜 الأربعون النووية للناشئة (9 – 12 سنة)</span><span>⭐ نضّر الله وجهك وحفظك!</span></div></div></div>
+      <div class="cert-sheet" id="certSheet"><div class="cert-inner-frame"><div class="cert-badge">🎓 شهادة إتمام الأربعين النووية للناشئة</div><h2>شهادة بطل السنة النبوية</h2><p class="cert-lead">تشهد منصة «الأربعين النووية للناشئة» بأن البطل / البطلة:</p><div class="cert-name" id="certStudentName">اسم البطل</div><p class="cert-body">قد أتمّ بنجاح دراسة <strong>الجزأين الأول والثاني من الأربعين النووية للناشئة (20 حديثاً)</strong> وحصل على <strong id="certStarsText">0 / 240 نجمة</strong>.</p><div class="cert-footer-row"><span>📜 الأربعون النووية للناشئة (9 – 12 سنة)</span><span>⭐ نضّر الله وجهك وحفظك!</span></div></div></div>
     </div>
   </div>
   <script src="lessons-data.js?v=5"></script>
